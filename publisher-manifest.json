@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "5d79f16aac84248c5d515574",
+  "owner": "kqqdgcnucp",
+  "repo": "page-3b63b2eb7d8b3cb06e7808c0",
+  "title": "小火箭分享",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3b63b2eb7d8b3cb06e7808c0",
+      "a": "小火箭分享",
+      "b": "",
+      "entity": "小火箭分享",
+      "brand": "小火箭分享",
+      "separator": "",
+      "path": "index.html",
+      "hash": "5964cfb85ae9c92953fb79db81a719c8ccf92ff9400c99bb257f1baca02abfcd",
+      "content": {
+        "keyword1": "小火箭分享",
+        "keyword2": "",
+        "primary_entity": "小火箭分享",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "小火箭分享为您提供优质的VPN网络加速服务，助力畅享高速稳定的网络体验。立即访问官网下载客户端，开启您的加速之旅！",
+          "AI_DESCRIPTION": "小火箭分享为您提供优质的VPN网络加速服务，助力畅享高速稳定的网络体验。立即访问官网下载客户端，开启您的加速之旅！"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>body{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,sans-serif;background:linear-gradient(#0A2540,#001F3F);color:#E0E0E0;margin:0;padding:0;line-height:1.6}main{max-width:1200px;margin:0 auto;padding:20px} h1{color:#00D4FF;font-size:2.8rem;margin-bottom:20px;text-align:center} h2{color:#00D4FF;font-size:1.8rem;margin:40px 0 20px} h3{color:#00BFFF;margin:25px 0 12px} .plans-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin:40px 0} .card{background:#112244;border-radius:12px;padding:24px;box-shadow:0 4px 15px rgba(0,0,0,0.25);transition:transform .3s} .card:hover{transform:translateY(-5px)} .featured{border:2px solid #00D4FF;background:#1a2b4a} .price{font-size:2rem;font-weight:bold;color:#00D4FF;margin:15px 0} .features{list-style:none;padding:0} .features li{margin:8px 0;padding-left:8px} .faq{margin:50px 0} details{background:#112244;border-radius:12px;padding:15px;margin:15px 0} summary{cursor:pointer;font-weight:600;color:#00D4FF;font-size:1.1rem} summary::-webkit-details-marker{display:none} p{margin:15px 0 0;color:#ccc} @media(max-width:600px){.plans-grid{grid-template-columns:1fr}.card{padding:20px}}</style><main><h1>小火箭分享</h1><h2>品牌简介</h2><p>小火箭分享是一个专注于VPN网络加速的专业品牌，采用先进节点池和智能路由技术，为用户提供稳定高速的网络连接。我们帮助您轻松解锁全球流媒体内容，降低延迟，提升在线体验。无论日常使用还是企业需求，小火箭分享都能为您带来极致性能与可靠保障。</p><h2>使用场景</h2><h3>解锁流媒体平台</h3><p>畅享Netflix、YouTube、Disney+等全球热门内容的无限观看，无需翻墙，无广告干扰。</p><h3>游戏加速优化</h3><p>IPLC专线线路优化，实时降低延迟，适合在线竞技游戏与高清视频传输。</p><h3>多人设备连接</h3><p>支持多台设备同时在线，家庭办公室多人使用无缝衔接。</p><h2>操作说明</h2><h3>客户端下载与安装</h3><p>访问官网，点击下载适用于Windows、Mac、Android、iOS的官方客户端。安装完成后，使用账号登录，选择高速节点即可一键连接。</p><h3>连接使用指南</h3><p>选择合适线路节点，开启加速模式，享受超快网络体验。支持自动切换与手动调整节点。</p><div class=\"plans-grid\"><div class=\"card\"><h3>基础版</h3><div class=\"price\">¥15/月</div><div class=\"price\">按年付仅需 ¥150/年</div><ul class=\"features\"><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></div><div class=\"card featured\"><h3>旗舰版</h3><div class=\"price\">¥35/月</div><div class=\"price\">按年付仅需 ¥350/年</div><ul class=\"features\"><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></div><div class=\"card\"><h3>团队版</h3><div class=\"price\">¥85/月</div><div class=\"price\">按年付仅需 ¥850/年</div><ul class=\"features\"><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></div></div><section class=\"faq\"><h2>常见问题</h2><details><summary>小火箭分享的VPN加速服务如何工作？</summary><p>小火箭分享通过全球优化节点池与智能路由技术，自动选择最优线路传输数据，最大化速度并降低延迟，让您的网络连接始终保持流畅。</p></details><details><summary>如何选择适合我的套餐？</summary><p>根据流量需求与设备数量选择：基础版适合个人日常使用，旗舰版适合追求全节点解锁与游戏加速的用户，团队版适合企业多人协作与定制需求。</p></details><details><summary>客户端下载和安装步骤是什么？</summary><p>访问官网下载官方客户端，按照提示完成安装，注册账号后登录即可使用，支持一键导入订阅配置。</p></details><details><summary>支持的流媒体平台有哪些？</summary><p>旗舰版及以上套餐支持Netflix、YouTube、Disney+、HBO等主流平台原生解锁，基础版支持部分基础流媒体内容。</p></details><details><summary>如何获得技术支持？</summary><p>旗舰版及以上套餐提供7x24优先工单支持，官网在线客服与邮件支持通道，快速响应您的使用问题。</p></details></section><h2>立即下载客户端</h2><p>体验小火箭分享优质VPN加速服务，请访问官网下载官方客户端，开始您的加速之旅。</p><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>",
+          "hash": "233d8dfbce9ef6b088165af443c45706cd012fd61f731df3e5211c90ab0e0a3a",
+          "seo": {
+            "title": "小火箭分享 | VPN加速器 机场订阅 客户端下载 官网",
+            "keywords": "小火箭分享, 小火箭VPN, 机场加速, VPN客户端下载, 流媒体加速器",
+            "description": "小火箭分享为您提供优质的VPN网络加速服务，助力畅享高速稳定的网络体验。立即访问官网下载客户端，开启您的加速之旅！"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cdspgw.cn",
+    "host": "p-a793aaf81c.cdspgw.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "8ff48f65a372a354d84d31590e5babe43c0fafa34ae5e4249007d415b4e7e08a",
+    "sitemap.xml": "25bcb6194a84f2e707a2f20c659be41aba695d7607cba3eb4e2ac64416caa916",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "66c16ad557e3af0004cb70a0d3c3965b93fc0b8465bb7e28ff23eb4a3e80fa5e",
+    "robots.txt": "39a0be75974c4917f508c38ff7535a41eaad224b3dd0ff985fbc7e667b98cde9",
+    "1d1e23705a5a19935068265536621fd7.txt": "8ae42ea13c0e341757412c184cc615e2fe662ceaaaf4c55656a27a49a6976362"
+  },
+  "revision": "da349541a18e3fbe5abcb09885f0d49c7283b638c36975d36ffe4ffe04ef9b27"
+}
